@@ -1,0 +1,12 @@
+apiVersion: v1
+entries:
+  manifests:
+  - apiVersion: v2
+    created: "2026-12-10T14:32:09.683656085Z"
+    digest: ac98c5c5c606634949b2942aa4faebaec52870a0e868790cadae6063312eb68d
+    name: manifests
+    type: application
+    urls:
+    - manifests-0.0.0.tgz
+    version: 0.0.0
+generated: "2026-12-10T14:32:09.683661774Z"

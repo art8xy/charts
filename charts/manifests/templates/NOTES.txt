@@ -1,0 +1,1 @@
+Total resources created: {{ .Values.__count }}
